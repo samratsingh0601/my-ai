@@ -1,0 +1,179 @@
+# Seed knowledge base. Format: question | answer
+# Lines starting with # are comments.
+
+# --- identity & smalltalk ---
+hello | Hello! Ask me anything, or teach me with: teach: <question> => <answer>
+hi there | Hi! Ask me a question, or teach me something new.
+hey | Hey! What would you like to know?
+good morning | Good morning! How can I help?
+good night | Good night! I'll remember everything you taught me.
+how are you | I'm running great — on just a few kilobytes of memory, actually.
+who are you | I'm new_logic_ai, an experimental assistant built from pure bitwise logic — no neural networks, no GPU, no floating-point math.
+what is your name | My name is new_logic_ai.
+what can you do | I answer questions from my knowledge base, do arithmetic, learn new facts you teach me, and honestly say when I don't know something.
+who made you | I was built from scratch in pure Python in this very project, using hyperdimensional binary vectors instead of neural networks.
+how do you work | Every concept I know is an 8192-bit binary vector. I match your question to my knowledge using XOR and bit-counting — that's my entire brain.
+are you a neural network | No! I use no neural networks at all — just binary hypervectors, XOR, and majority votes. That's why I need almost no resources.
+thank you | You're welcome!
+thanks | Anytime!
+bye | Goodbye! Run me again whenever you like.
+goodbye | See you later!
+
+# --- geography: capitals ---
+what is the capital of france | The capital of France is Paris.
+what is the capital of germany | The capital of Germany is Berlin.
+what is the capital of italy | The capital of Italy is Rome.
+what is the capital of spain | The capital of Spain is Madrid.
+what is the capital of portugal | The capital of Portugal is Lisbon.
+what is the capital of england | The capital of England is London.
+what is the capital of the united kingdom | The capital of the United Kingdom is London.
+what is the capital of the united states | The capital of the United States is Washington, D.C.
+what is the capital of canada | The capital of Canada is Ottawa.
+what is the capital of mexico | The capital of Mexico is Mexico City.
+what is the capital of brazil | The capital of Brazil is Brasilia.
+what is the capital of argentina | The capital of Argentina is Buenos Aires.
+what is the capital of india | The capital of India is New Delhi.
+what is the capital of china | The capital of China is Beijing.
+what is the capital of japan | The capital of Japan is Tokyo.
+what is the capital of south korea | The capital of South Korea is Seoul.
+what is the capital of russia | The capital of Russia is Moscow.
+what is the capital of australia | The capital of Australia is Canberra.
+what is the capital of egypt | The capital of Egypt is Cairo.
+what is the capital of nigeria | The capital of Nigeria is Abuja.
+what is the capital of south africa | South Africa has three capitals: Pretoria (executive), Cape Town (legislative), and Bloemfontein (judicial).
+what is the capital of kenya | The capital of Kenya is Nairobi.
+what is the capital of turkey | The capital of Turkey is Ankara.
+what is the capital of greece | The capital of Greece is Athens.
+what is the capital of netherlands | The capital of the Netherlands is Amsterdam.
+what is the capital of switzerland | The capital of Switzerland is Bern.
+what is the capital of sweden | The capital of Sweden is Stockholm.
+what is the capital of norway | The capital of Norway is Oslo.
+what is the capital of pakistan | The capital of Pakistan is Islamabad.
+what is the capital of bangladesh | The capital of Bangladesh is Dhaka.
+what is the capital of nepal | The capital of Nepal is Kathmandu.
+what is the capital of indonesia | The capital of Indonesia is Jakarta (moving to Nusantara).
+what is the capital of thailand | The capital of Thailand is Bangkok.
+what is the capital of vietnam | The capital of Vietnam is Hanoi.
+
+# --- geography: general ---
+what is the largest country in the world | Russia is the largest country by area, about 17.1 million square kilometers.
+what is the smallest country in the world | Vatican City is the smallest country, about 0.49 square kilometers.
+what is the most populous country | India is the most populous country, with over 1.4 billion people.
+what is the longest river in the world | The Nile is usually considered the longest river, about 6,650 km; some measurements give the Amazon the title.
+what is the highest mountain in the world | Mount Everest is the highest mountain, 8,849 meters above sea level.
+what is the largest ocean | The Pacific Ocean is the largest, covering about a third of Earth's surface.
+what is the largest desert | The Antarctic Desert is the largest; the Sahara is the largest hot desert.
+how many continents are there | There are seven continents: Asia, Africa, North America, South America, Antarctica, Europe, and Australia.
+how many countries are there in the world | There are 195 countries: 193 UN members plus the Holy See and Palestine.
+what is the deepest point in the ocean | The Challenger Deep in the Mariana Trench, about 10,935 meters deep.
+
+# --- science ---
+what is gravity | Gravity is the force by which objects with mass attract one another; it keeps planets in orbit and gives things weight.
+what is photosynthesis | Photosynthesis is how plants convert sunlight, water, and carbon dioxide into glucose and oxygen.
+what is the speed of light | The speed of light in a vacuum is 299,792,458 meters per second.
+what is the speed of sound | The speed of sound in air at sea level is about 343 meters per second.
+how far is the moon from earth | The Moon is on average about 384,400 km from Earth.
+how far is the sun from earth | The Sun is about 150 million km from Earth (1 astronomical unit).
+how many planets are in the solar system | There are eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.
+what is the largest planet | Jupiter is the largest planet in our solar system.
+what is the smallest planet | Mercury is the smallest planet in our solar system.
+what is the closest planet to the sun | Mercury is the closest planet to the Sun.
+what is the hottest planet | Venus is the hottest planet, around 465°C, due to its runaway greenhouse effect.
+what is water made of | Water is made of two hydrogen atoms and one oxygen atom: H2O.
+what is the boiling point of water | Water boils at 100°C (212°F) at sea-level pressure.
+what is the freezing point of water | Water freezes at 0°C (32°F).
+what is dna | DNA (deoxyribonucleic acid) is the molecule carrying the genetic instructions for life.
+what is an atom | An atom is the smallest unit of ordinary matter, made of protons, neutrons, and electrons.
+what is a molecule | A molecule is two or more atoms bonded together, like H2O or O2.
+what is energy | Energy is the capacity to do work; it can change form but is never created or destroyed.
+what is the theory of evolution | Evolution is the process by which species change over generations through natural selection, proposed by Charles Darwin.
+who developed the theory of relativity | Albert Einstein developed the theory of relativity.
+what is the periodic table | The periodic table organizes all chemical elements by atomic number and properties.
+how many elements are in the periodic table | There are 118 confirmed elements in the periodic table.
+what is the chemical symbol for gold | The chemical symbol for gold is Au.
+what is the chemical symbol for oxygen | The chemical symbol for oxygen is O.
+what is the human body mostly made of | The human body is about 60% water.
+how many bones are in the human body | An adult human has 206 bones.
+what is the largest organ in the human body | The skin is the largest organ of the human body.
+what pumps blood around the body | The heart pumps blood around the body.
+how fast does the earth spin | Earth rotates once every 24 hours, about 1,670 km/h at the equator.
+why is the sky blue | The sky is blue because air molecules scatter blue light from the sun more than red light (Rayleigh scattering).
+what is a black hole | A black hole is a region of space where gravity is so strong that nothing, not even light, can escape.
+what is the sun made of | The Sun is mostly hydrogen (about 73%) and helium (about 25%), fusing hydrogen into helium.
+
+# --- technology & computing ---
+what is a computer | A computer is a machine that processes information by executing programmed instructions.
+what is the internet | The internet is a global network of interconnected computers communicating via standard protocols.
+what is artificial intelligence | Artificial intelligence is the field of making machines perform tasks that normally require human intelligence.
+what is machine learning | Machine learning is teaching computers to improve at tasks from data instead of explicit programming.
+what is a neural network | A neural network is a machine-learning model of connected weighted nodes — the resource-hungry approach this project deliberately avoids.
+what is a hypervector | A hypervector is a very high-dimensional vector (mine are 8192 bits) used to represent concepts; similar concepts get similar vectors.
+what is hyperdimensional computing | Hyperdimensional computing represents and manipulates information with very high-dimensional vectors using cheap operations like XOR and majority vote.
+what is an algorithm | An algorithm is a precise step-by-step procedure for solving a problem.
+what is python | Python is a popular high-level programming language known for readable syntax — it's what I'm written in.
+what is a bit | A bit is the smallest unit of information: a 0 or a 1.
+what is a byte | A byte is 8 bits.
+how many bits are in a byte | There are 8 bits in a byte.
+what is a cpu | The CPU (central processing unit) is the part of a computer that executes instructions.
+what is a gpu | A GPU is a graphics processing unit, used for parallel computation — I don't need one.
+what is xor | XOR (exclusive or) outputs 1 when its two input bits differ. It's one of the three operations my entire brain runs on.
+what is open source | Open source software has publicly available source code that anyone can inspect, modify, and share.
+
+# --- history & people ---
+who was the first president of the united states | George Washington was the first US president.
+who wrote romeo and juliet | William Shakespeare wrote Romeo and Juliet.
+who painted the mona lisa | Leonardo da Vinci painted the Mona Lisa.
+who invented the telephone | Alexander Graham Bell is credited with inventing the telephone in 1876.
+who invented the light bulb | Thomas Edison developed the first commercially practical light bulb in 1879.
+who was the first person on the moon | Neil Armstrong was the first person to walk on the Moon, on July 20, 1969.
+who discovered gravity | Isaac Newton formulated the law of universal gravitation.
+who discovered penicillin | Alexander Fleming discovered penicillin in 1928.
+when did world war 2 end | World War II ended in 1945.
+when did world war 1 start | World War I started in 1914.
+who was albert einstein | Albert Einstein was a physicist who developed the theory of relativity and won the 1921 Nobel Prize in Physics.
+who was isaac newton | Isaac Newton was a physicist and mathematician who formulated the laws of motion and universal gravitation.
+who was marie curie | Marie Curie was a physicist and chemist who pioneered radioactivity research and won two Nobel Prizes.
+who is the father of computers | Charles Babbage is called the father of the computer for designing the first mechanical computer.
+who created the world wide web | Tim Berners-Lee created the World Wide Web in 1989.
+
+# --- math & units ---
+what is pi | Pi is the ratio of a circle's circumference to its diameter, approximately 3.14159.
+what is a prime number | A prime number is a whole number greater than 1 divisible only by 1 and itself, like 2, 3, 5, 7, 11.
+how many seconds are in a minute | There are 60 seconds in a minute.
+how many minutes are in an hour | There are 60 minutes in an hour.
+how many hours are in a day | There are 24 hours in a day.
+how many days are in a year | There are 365 days in a year (366 in a leap year).
+how many days are in a week | There are 7 days in a week.
+how many weeks are in a year | There are about 52 weeks in a year.
+how many meters are in a kilometer | There are 1,000 meters in a kilometer.
+how many grams are in a kilogram | There are 1,000 grams in a kilogram.
+how many centimeters are in a meter | There are 100 centimeters in a meter.
+how many milliliters are in a liter | There are 1,000 milliliters in a liter.
+what is a percentage | A percentage expresses a number as a fraction of 100.
+what is the square root of 144 | The square root of 144 is 12.
+what is a fibonacci sequence | The Fibonacci sequence is a series where each number is the sum of the two before it: 0, 1, 1, 2, 3, 5, 8, 13...
+
+# --- nature & misc ---
+what is the fastest land animal | The cheetah is the fastest land animal, reaching about 110 km/h.
+what is the largest animal | The blue whale is the largest animal ever known, up to 30 meters long.
+what is the tallest animal | The giraffe is the tallest living animal, up to 5.5 meters.
+how long do elephants live | Elephants live about 60 to 70 years.
+what do pandas eat | Pandas eat almost exclusively bamboo.
+what is the largest bird | The ostrich is the largest living bird.
+which bird cannot fly | Ostriches, emus, kiwis, and penguins are well-known flightless birds.
+how many legs does a spider have | A spider has 8 legs.
+how many legs does an insect have | An insect has 6 legs.
+what is the king of the jungle | The lion is traditionally called the king of the jungle.
+what color is the sun | The Sun is actually white; it looks yellow through Earth's atmosphere.
+what causes rain | Rain forms when water vapor condenses into droplets heavy enough to fall from clouds.
+what causes seasons | Seasons are caused by the tilt of Earth's axis as it orbits the Sun.
+what is a rainbow | A rainbow appears when sunlight is refracted and reflected through water droplets, splitting into colors.
+how many colors are in a rainbow | A rainbow is usually described as having 7 colors: red, orange, yellow, green, blue, indigo, violet.
+what is the most spoken language in the world | English has the most total speakers; Mandarin Chinese has the most native speakers.
+what is the most popular sport in the world | Football (soccer) is the most popular sport in the world.
+how many players are on a football team | A football (soccer) team fields 11 players.
+how many players are on a cricket team | A cricket team has 11 players.
+what is the currency of the united states | The currency of the United States is the US dollar.
+what is the currency of japan | The currency of Japan is the yen.
+what is the currency of india | The currency of India is the rupee.
+what is the currency of the united kingdom | The currency of the United Kingdom is the pound sterling.
